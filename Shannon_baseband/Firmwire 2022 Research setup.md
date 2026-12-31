@@ -82,4 +82,3 @@ cpsr           0x60000033          1610612787
 
 ```
 
-Connect to existing container [[FirmWire Setup#Connect to existing container]]
