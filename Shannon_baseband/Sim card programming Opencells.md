@@ -7,7 +7,7 @@ sudo ./program_uicc --adm 12345678 --imsi 208920100001101 --isdn 00000001 --acc 
 ```
 
 ```
-coe@coe:~/baseband/uicc-v3.3$ sudo ./program_uicc
+~/baseband/uicc-v3.3$ sudo ./program_uicc
 
 Existing values in USIM
 ICCID: 89330061100000000198
@@ -67,13 +67,13 @@ NAT:
 ```
 
 ```
-coe@coe:~/baseband$ sudo iptables -t nat -L POSTROUTING -v -n
+~/baseband$ sudo iptables -t nat -L POSTROUTING -v -n
 Chain POSTROUTING (policy ACCEPT 7923 packets, 1586K bytes)
  pkts bytes target     prot opt in     out     source               destination         
     1    32 MASQUERADE  0    --  *      !docker0  172.17.0.0/16        0.0.0.0/0           
   934  198K MASQUERADE  0    --  *      eno2np1  0.0.0.0/0            0.0.0.0/0           
     0     0 MASQUERADE  0    --  *      eno2np1  172.16.0.0/24        0.0.0.0/0           
-coe@coe:~/baseband$ sudo iptables -L FORWARD -v -n
+~/baseband$ sudo iptables -L FORWARD -v -n
 Chain FORWARD (policy DROP 234 packets, 61989 bytes)
  pkts bytes target     prot opt in     out     source               destination         
 23927   19M DOCKER-USER  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
@@ -81,7 +81,7 @@ Chain FORWARD (policy DROP 234 packets, 61989 bytes)
 14462   17M ACCEPT     0    --  eno2np1 srs_spgw_sgi  0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
  9231 1787K ACCEPT     0    --  srs_spgw_sgi eno2np1  0.0.0.0/0            0.0.0.0/0           
     0     0 ACCEPT     0    --  eno2np1 srs_spgw_sgi  0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
-coe@coe:~/baseband$ 
+~/baseband$ 
 
 ```
 
