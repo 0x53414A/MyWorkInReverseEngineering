@@ -7,8 +7,8 @@ OpenCells SIM cards are programmable UICC/USIM test cards built for private 4G L
 
 FirmWire is a full-system baseband firmware analysis platform that supports Samsung and MediaTek. It enables fuzzing, root-cause analysis, and debugging of baseband firmware images.
 
-Firmwire reference: https://github.com/FirmWire/FirmWire
+- Firmwire reference: https://github.com/FirmWire/FirmWire
 
-SrsRAN: https://www.srslte.com
+- SrsRAN: https://www.srslte.com
 
-opencells sim: https://open-cells.com
+- opencells sim: https://open-cells.com
