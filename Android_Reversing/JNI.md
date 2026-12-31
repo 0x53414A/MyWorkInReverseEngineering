@@ -26,6 +26,6 @@ public class HelloJNI {  // Save as HelloJNI.java
 }
 ```
 
-source: https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html (NTU Singapore)
+referenced site for code: https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html (NTU Singapore)
 
 
