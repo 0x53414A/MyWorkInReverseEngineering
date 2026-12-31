@@ -8,7 +8,8 @@ Jadx is a good tool to view reversed code from dex files, and helps in getting a
 
 Example JNI code:
 
-```public class HelloJNI {  // Save as HelloJNI.java
+```
+public class HelloJNI {  // Save as HelloJNI.java
    static {
       System.loadLibrary("hello"); // Load native library hello.dll (Windows) or libhello.so (Unixes)
                                    //  at runtime
@@ -22,7 +23,8 @@ Example JNI code:
    public static void main(String[] args) {
       new HelloJNI().sayHello();  // Create an instance and invoke the native method
    }
-}```
+}
+```
 
 source: https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html (NTU Singapore)
 
