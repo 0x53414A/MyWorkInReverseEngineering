@@ -6,7 +6,7 @@ Execute `firmwire.py` with `--console` flag:
 python3 firmwire.py modem.bin --console
 ```
 
-Connect to the container using new terminal, see [[FirmWire Setup#Connect to existing container]]
+Connect to the container using new terminal
 
 Connect to the IPython kernel:
 ```
