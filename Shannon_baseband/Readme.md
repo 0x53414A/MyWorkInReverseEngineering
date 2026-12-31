@@ -4,3 +4,9 @@ Vulnerabilities if found, have the potential to be chained to perform remote cod
 
 SrsRAN is Open-source 4G and 5G software radio suites developed by Software Radio Systems.
 OpenCells SIM cards are programmable UICC/USIM test cards built for private 4G LTE and 5G cellular testbeds (such as OpenAirInterface, srsRAN, and Open5GS). These come with pre configured lab credentials and can be modified as per need. It complies with 3GPP standards.
+
+FirmWire is a full-system baseband firmware analysis platform that supports Samsung and MediaTek. It enables fuzzing, root-cause analysis, and debugging of baseband firmware images.
+
+Firmwire reference: https://github.com/FirmWire/FirmWire
+SrsRAN: https://www.srslte.com
+opencells sim: https://open-cells.com
